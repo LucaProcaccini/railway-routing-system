@@ -1,0 +1,14 @@
+# Ambienti virtuali
+venv/
+env/
+
+# File di cache Python
+__pycache__/
+*.pyc
+
+# Dataset pesanti
+*.txt
+*.zip
+
+# Eccezioni
+!requirements.txt
